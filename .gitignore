@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Convex
+.convex/
+
+# ML Models (large files)
+ml-service/models/*.joblib
+ml-service/models/*.h5
+ml-service/models/*.pkl
+
+# Logs
+*.log
+npm-debug.log*
